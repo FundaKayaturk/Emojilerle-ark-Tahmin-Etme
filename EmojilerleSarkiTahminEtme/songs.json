@@ -1,0 +1,1676 @@
+[
+  {
+    "id": 1,
+    "title": "Kuzu Kuzu",
+    "artist": "Tarkan",
+    "clues": [
+      {
+        "emoji": "🐑"
+      },
+      {
+        "emoji": "🐑"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 3,
+    "title": "Kış Güneşi",
+    "artist": "Tarkan",
+    "clues": [
+      {
+        "emoji": "❄️☃️"
+      },
+      {
+        "emoji": "☀️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 4,
+    "title": "Dudu",
+    "artist": "Tarkan",
+    "clues": [
+      {
+        "emoji": "🦜"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "category": "pop"
+  },
+  {
+    "id": 5,
+    "title": "Hüp",
+    "artist": "Tarkan",
+    "clues": [
+      {
+        "emoji": "😗💨"
+      }
+    ],
+    "altAnswers": [
+      "Hüpp"
+    ],
+    "difficulty": 3,
+    "category": "pop"
+  },
+  {
+    "id": 6,
+    "title": "Şıkıdım",
+    "artist": "Tarkan",
+    "clues": [
+      {
+        "emoji": "💃"
+      },
+      {
+        "emoji": "🎶"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "category": "pop"
+  },
+  {
+    "id": 7,
+    "title": "Bangır Bangır",
+    "artist": "Gülşen",
+    "clues": [
+      {
+        "emoji": "🔊"
+      },
+      {
+        "emoji": "🔊"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 8,
+    "title": "Of Of",
+    "artist": "Gülşen",
+    "clues": [
+      {
+        "emoji": "😮‍💨"
+      },
+      {
+        "emoji": "😮‍💨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 9,
+    "title": "Kardan Adam",
+    "artist": "Gülşen",
+    "clues": [
+      {
+        "emoji": "❄️(⛄)"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 10,
+    "title": "Gülümse",
+    "artist": "Sezen Aksu",
+    "clues": [
+      {
+        "emoji": "😊"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 11,
+    "title": "Firuze",
+    "artist": "Sezen Aksu",
+    "clues": [
+      {
+        "emoji": "💎🩵"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "category": "pop"
+  },
+  {
+    "id": 12,
+    "title": "Hadi Bakalım",
+    "artist": "Sezen Aksu",
+    "clues": [
+      {
+        "emoji": "👉🏃"
+      },
+      {
+        "emoji": "👀"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 15,
+    "title": "Düm Tek Tek",
+    "artist": "Hadise",
+    "clues": [
+      {
+        "emoji": "🥁"
+      },
+      {
+        "emoji": "☝️"
+      },
+      {
+        "emoji": "☝️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 16,
+    "title": "Prenses",
+    "artist": "Hadise",
+    "clues": [
+      {
+        "emoji": "👸"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 18,
+    "title": "Evlenmeliyiz",
+    "artist": "Hadise",
+    "clues": [
+      {
+        "emoji": "💍👰🤵"
+      },
+      {
+        "emoji": "❗"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 19,
+    "title": "Mayın Tarlası",
+    "artist": "Şebnem Ferah",
+    "clues": [
+      {
+        "emoji": "💣"
+      },
+      {
+        "emoji": "🌾"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 20,
+    "title": "Sigara",
+    "artist": "Şebnem Ferah",
+    "clues": [
+      {
+        "emoji": "🚬"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 22,
+    "title": "Pembe Mezarlık",
+    "artist": "Model",
+    "clues": [
+      {
+        "emoji": "🩷"
+      },
+      {
+        "emoji": "🪦"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 24,
+    "title": "Bir Derdim Var",
+    "artist": "mor ve ötesi",
+    "clues": [
+      {
+        "emoji": "1️⃣"
+      },
+      {
+        "emoji": "😣"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 26,
+    "title": "Deli",
+    "artist": "mor ve ötesi",
+    "clues": [
+      {
+        "emoji": "🤪"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 27,
+    "title": "Bu Akşam",
+    "artist": "Duman",
+    "clues": [
+      {
+        "emoji": "👉"
+      },
+      {
+        "emoji": "🌆"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 28,
+    "title": "Senden Daha Güzel",
+    "artist": "Duman",
+    "clues": [
+      {
+        "emoji": "🫵"
+      },
+      {
+        "emoji": "😍"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 29,
+    "title": "Elleri Ellerime",
+    "artist": "Duman",
+    "clues": [
+      {
+        "emoji": "🙌"
+      },
+      {
+        "emoji": "🙌"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 31,
+    "title": "İstanbul'da Sonbahar",
+    "artist": "Teoman",
+    "clues": [
+      {
+        "emoji": "🍂(🌉)"
+      }
+    ],
+    "altAnswers": [
+      "İstanbulda Sonbahar"
+    ],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 32,
+    "title": "Renkli Rüyalar Oteli",
+    "artist": "Teoman",
+    "clues": [
+      {
+        "emoji": "🌈"
+      },
+      {
+        "emoji": "💤💭"
+      },
+      {
+        "emoji": "🏨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 33,
+    "title": "Papatya",
+    "artist": "Teoman",
+    "clues": [
+      {
+        "emoji": "🌼"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 34,
+    "title": "Durma Yağmur Durma",
+    "artist": "Gripin",
+    "clues": [
+      {
+        "emoji": "✋"
+      },
+      {
+        "emoji": "🌧️"
+      },
+      {
+        "emoji": "✋"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 36,
+    "title": "Bir Kadın Çizeceksin",
+    "artist": "Manga",
+    "clues": [
+      {
+        "emoji": "1️⃣"
+      },
+      {
+        "emoji": "👩"
+      },
+      {
+        "emoji": "✏️🖼️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 37,
+    "title": "Dursun Zaman",
+    "artist": "Manga",
+    "clues": [
+      {
+        "emoji": "⏰/🛑"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 38,
+    "title": "Islak Islak",
+    "artist": "Cem Karaca",
+    "clues": [
+      {
+        "emoji": "💧"
+      },
+      {
+        "emoji": "💧"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 39,
+    "title": "Resimdeki Gözyaşları",
+    "artist": "Cem Karaca",
+    "clues": [
+      {
+        "emoji": "🖼️"
+      },
+      {
+        "emoji": "😢💧"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 40,
+    "title": "Yakar Geçerim",
+    "artist": "Ajda Pekkan",
+    "clues": [
+      {
+        "emoji": "🔥"
+      },
+      {
+        "emoji": "🚶‍♀️💨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 41,
+    "title": "Bambaşka Biri",
+    "artist": "Ajda Pekkan",
+    "clues": [
+      {
+        "emoji": "🆕✨"
+      },
+      {
+        "emoji": "🧍"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 42,
+    "title": "Petrol",
+    "artist": "Ajda Pekkan",
+    "clues": [
+      {
+        "emoji": "🛢️⛽"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 43,
+    "title": "Sevmekten Kim Usanır",
+    "artist": "Ajda Pekkan",
+    "clues": [
+      {
+        "emoji": "😍❤️"
+      },
+      {
+        "emoji": "🕵️"
+      },
+      {
+        "emoji": "😩🥱"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "category": "pop"
+  },
+  {
+    "id": 44,
+    "title": "Şeker Oğlan",
+    "artist": "Ajda Pekkan",
+    "clues": [
+      {
+        "emoji": "🍬"
+      },
+      {
+        "emoji": "👦"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 46,
+    "title": "Shake It Up Şekerim",
+    "artist": "Kenan Doğulu",
+    "clues": [
+      {
+        "emoji": "🫨"
+      },
+      {
+        "emoji": "🍬"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 47,
+    "title": "Hasta",
+    "artist": "Hande Yener",
+    "clues": [
+      {
+        "emoji": "🤒🌡️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 48,
+    "title": "Kelepçe",
+    "artist": "Hande Yener",
+    "clues": [
+      {
+        "emoji": "✊(⛓️)"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 50,
+    "title": "Karabiberim",
+    "artist": "Serdar Ortaç",
+    "clues": [
+      {
+        "emoji": "⚫"
+      },
+      {
+        "emoji": "🌶️"
+      }
+    ],
+    "altAnswers": [
+      "Kara Biberim"
+    ],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 51,
+    "title": "Padişah",
+    "artist": "Serdar Ortaç",
+    "clues": [
+      {
+        "emoji": "👑/🤴"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 52,
+    "title": "Aşkın Olayım",
+    "artist": "Simge",
+    "clues": [
+      {
+        "emoji": "❤️"
+      },
+      {
+        "emoji": "🙋‍♀️🫵"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 53,
+    "title": "Yalan",
+    "artist": "Tan Taşçı",
+    "clues": [
+      {
+        "emoji": "🤥"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 55,
+    "title": "Araba",
+    "artist": "Mustafa Sandal",
+    "clues": [
+      {
+        "emoji": "🚗"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "pop"
+  },
+  {
+    "id": 56,
+    "title": "İsyankar",
+    "artist": "Mustafa Sandal",
+    "clues": [
+      {
+        "emoji": "😤✊"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 57,
+    "title": "Es",
+    "artist": "Mustafa Ceceli",
+    "clues": [
+      {
+        "emoji": "🌬️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "category": "pop"
+  },
+  {
+    "id": 58,
+    "title": "Yabancı",
+    "artist": "Sıla",
+    "clues": [
+      {
+        "emoji": "👽"
+      },
+      {
+        "emoji": "🚪"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 59,
+    "title": "Zor Kadın",
+    "artist": "Sertab Erener",
+    "clues": [
+      {
+        "emoji": "💪😤"
+      },
+      {
+        "emoji": "👩"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 61,
+    "title": "Benim Ol",
+    "artist": "Edis",
+    "clues": [
+      {
+        "emoji": "🙋‍♂️"
+      },
+      {
+        "emoji": "💍🫵"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 65,
+    "title": "Geceler",
+    "artist": "Ezhel",
+    "clues": [
+      {
+        "emoji": "🌃"
+      },
+      {
+        "emoji": "🌙"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 66,
+    "title": "Affet",
+    "artist": "Müslüm Gürses",
+    "clues": [
+      {
+        "emoji": "🙏"
+      },
+      {
+        "emoji": "😔"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "arabesk"
+  },
+  {
+    "id": 67,
+    "title": "Nilüfer",
+    "artist": "Müslüm Gürses",
+    "clues": [
+      {
+        "emoji": "🪷"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "arabesk"
+  },
+  {
+    "id": 68,
+    "title": "Bana Sor",
+    "artist": "Ferdi Tayfur",
+    "clues": [
+      {
+        "emoji": "👉🙋‍♂️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "arabesk"
+  },
+  {
+    "id": 69,
+    "title": "Mavi Mavi",
+    "artist": "İbrahim Tatlıses",
+    "clues": [
+      {
+        "emoji": "💙"
+      },
+      {
+        "emoji": "💙"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "arabesk"
+  },
+  {
+    "id": 70,
+    "title": "Haydi Söyle",
+    "artist": "İbrahim Tatlıses",
+    "clues": [
+      {
+        "emoji": "👉🏃"
+      },
+      {
+        "emoji": "🗣️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "arabesk"
+  },
+  {
+    "id": 72,
+    "title": "Domates Biber Patlıcan",
+    "artist": "Barış Manço",
+    "clues": [
+      {
+        "emoji": "🍅"
+      },
+      {
+        "emoji": "🌶️"
+      },
+      {
+        "emoji": "🍆"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 73,
+    "title": "Gülpembe",
+    "artist": "Barış Manço",
+    "clues": [
+      {
+        "emoji": "🌹"
+      },
+      {
+        "emoji": "🩷"
+      }
+    ],
+    "altAnswers": [
+      "Gül Pembe"
+    ],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 74,
+    "title": "Lambaya Püf De",
+    "artist": "Barış Manço",
+    "clues": [
+      {
+        "emoji": "💡"
+      },
+      {
+        "emoji": "😗💨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 75,
+    "title": "Sarı Çizmeli Mehmet Ağa",
+    "artist": "Barış Manço",
+    "clues": [
+      {
+        "emoji": "💛"
+      },
+      {
+        "emoji": "👢"
+      },
+      {
+        "emoji": "👳‍♂️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 77,
+    "title": "Kol Düğmeleri",
+    "artist": "Barış Manço",
+    "clues": [
+      {
+        "emoji": "💪"
+      },
+      {
+        "emoji": "🔘🔘"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "rock"
+  },
+  {
+    "id": 78,
+    "title": "Nane Limon Kabuğu",
+    "artist": "Barış Manço",
+    "clues": [
+      {
+        "emoji": "🌿"
+      },
+      {
+        "emoji": "🍋"
+      },
+      {
+        "emoji": "🍊🔪"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "rock"
+  },
+  {
+    "id": 86,
+    "title": "Arım Balım Peteğim",
+    "artist": "Türkü",
+    "clues": [
+      {
+        "emoji": "🐝"
+      },
+      {
+        "emoji": "🍯"
+      },
+      {
+        "emoji": "🟨🟨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 90,
+    "title": "Gönül Dağı",
+    "artist": "Neşet Ertaş",
+    "clues": [
+      {
+        "emoji": "❤️"
+      },
+      {
+        "emoji": "⛰️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 91,
+    "title": "Uzun İnce Bir Yoldayım",
+    "artist": "Âşık Veysel",
+    "clues": [
+      {
+        "emoji": "📏"
+      },
+      {
+        "emoji": "🪡"
+      },
+      {
+        "emoji": "1️⃣"
+      },
+      {
+        "emoji": "🛣️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 92,
+    "title": "Kara Toprak",
+    "artist": "Âşık Veysel",
+    "clues": [
+      {
+        "emoji": "🖤"
+      },
+      {
+        "emoji": "🟫"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 93,
+    "title": "Küsme Aşka",
+    "artist": "Oğuzhan Koç",
+    "clues": [
+      {
+        "emoji": "👀"
+      },
+      {
+        "emoji": "💵"
+      },
+      {
+        "emoji": "🙌"
+      },
+      {
+        "emoji": "🔥"
+      },
+      {
+        "emoji": "👅"
+      },
+      {
+        "emoji": "🤫"
+      },
+      {
+        "emoji": "😭"
+      },
+      {
+        "emoji": "🕰️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "pop"
+  },
+  {
+    "id": 95,
+    "title": "Hey Onbeşli",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "👋"
+      },
+      {
+        "emoji": "1️⃣5️⃣"
+      },
+      {
+        "emoji": "👋1️⃣5️⃣"
+      },
+      {
+        "emoji": "🫲💥"
+      },
+      {
+        "emoji": "🛣️"
+      },
+      {
+        "emoji": "🪨🪨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 96,
+    "title": "Çanakkale İçinde",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🥣🏰"
+      },
+      {
+        "emoji": "🪞"
+      },
+      {
+        "emoji": "🛒"
+      },
+      {
+        "emoji": "👩"
+      },
+      {
+        "emoji": "🙋🚶"
+      },
+      {
+        "emoji": "😈"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 97,
+    "title": "Ankara'nın Taşına Bak",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🏛️"
+      },
+      {
+        "emoji": "🪨"
+      },
+      {
+        "emoji": "👀"
+      },
+      {
+        "emoji": "👀"
+      },
+      {
+        "emoji": "😢💧"
+      },
+      {
+        "emoji": "👀"
+      }
+    ],
+    "altAnswers": [
+      "Ankaranın Taşına Bak"
+    ],
+    "difficulty": 1,
+    "category": "turku"
+  },
+  {
+    "id": 98,
+    "title": "Ayva Çiçek Açmış",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🍐"
+      },
+      {
+        "emoji": "🌸"
+      },
+      {
+        "emoji": "📖"
+      },
+      {
+        "emoji": "🍃🍃"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 99,
+    "title": "Fincanı Taştan Oyarlar",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "☕"
+      },
+      {
+        "emoji": "🪨"
+      },
+      {
+        "emoji": "⛏️"
+      },
+      {
+        "emoji": "🍷"
+      },
+      {
+        "emoji": "👇"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 100,
+    "title": "Mavilim",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "💙"
+      },
+      {
+        "emoji": "💙"
+      },
+      {
+        "emoji": "🍊"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "turku"
+  },
+  {
+    "id": 101,
+    "title": "Bahçelerde Börülce",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🏡🌳"
+      },
+      {
+        "emoji": "🫘"
+      },
+      {
+        "emoji": "🙋"
+      },
+      {
+        "emoji": "1️⃣"
+      },
+      {
+        "emoji": "💑"
+      },
+      {
+        "emoji": "😍👀"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 102,
+    "title": "Kırmızı Gül Demet Demet",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "❤️🌹"
+      },
+      {
+        "emoji": "💐"
+      },
+      {
+        "emoji": "💐"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "turku"
+  },
+  {
+    "id": 104,
+    "title": "Ah Bir Ataş Ver",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "😮"
+      },
+      {
+        "emoji": "1️⃣"
+      },
+      {
+        "emoji": "🔥"
+      },
+      {
+        "emoji": "🫴"
+      },
+      {
+        "emoji": "🚬"
+      },
+      {
+        "emoji": "🔥"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 105,
+    "title": "İzmir'in Kavakları",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🌊🏙️"
+      },
+      {
+        "emoji": "🌳🌳"
+      },
+      {
+        "emoji": "🍃🍃"
+      }
+    ],
+    "altAnswers": [
+      "İzmirin Kavakları"
+    ],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 106,
+    "title": "Yüksek Yüksek Tepelere",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "⛰️⛰️"
+      },
+      {
+        "emoji": "🏠"
+      },
+      {
+        "emoji": "🔨"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "category": "turku"
+  },
+  {
+    "id": 107,
+    "title": "Gesi Bağları",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🍇(🌿)"
+      },
+      {
+        "emoji": "🚶"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "category": "turku"
+  },
+  {
+    "id": 108,
+    "title": "Kâtip Arzuhalim",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🧑‍💼"
+      },
+      {
+        "emoji": "📜"
+      },
+      {
+        "emoji": "✍️"
+      },
+      {
+        "emoji": "💑"
+      }
+    ],
+    "altAnswers": [
+      "Katip Arzuhalim"
+    ],
+    "difficulty": 3,
+    "category": "turku"
+  },
+  {
+    "id": 109,
+    "title": "Sarı Gelin",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "💛"
+      },
+      {
+        "emoji": "👰"
+      },
+      {
+        "emoji": "😍"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "category": "turku"
+  },
+  {
+    "id": 110,
+    "title": "Poşet",
+    "artist": "Serdar Ortaç",
+    "clues": [
+      {
+        "emoji": "🫵🗑️"
+      },
+      {
+        "emoji": "🛍️😢"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "rows": [
+      [
+        "🫵🗑️"
+      ],
+      [
+        "🛍️😢"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 111,
+    "title": "Bas Gaza",
+    "artist": "İsmail YK",
+    "clues": [
+      {
+        "emoji": "🦶⛽"
+      },
+      {
+        "emoji": "❤️"
+      },
+      {
+        "emoji": "🦶⛽"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "rows": [
+      [
+        "🦶⛽",
+        "❤️"
+      ],
+      [
+        "🦶⛽"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 112,
+    "title": "Paramparça",
+    "artist": "Teoman",
+    "clues": [
+      {
+        "emoji": "🎂🎈"
+      },
+      {
+        "emoji": "🥴🍷"
+      },
+      {
+        "emoji": "🖤😢"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "rows": [
+      [
+        "🎂🎈"
+      ],
+      [
+        "🥴🍷",
+        "🖤😢"
+      ]
+    ],
+    "category": "rock"
+  },
+  {
+    "id": 113,
+    "title": "Seni Yerler",
+    "artist": "Sezen Aksu",
+    "clues": [
+      {
+        "emoji": "🫵🍽️"
+      },
+      {
+        "emoji": "🍽️"
+      },
+      {
+        "emoji": "🫵😋"
+      },
+      {
+        "emoji": "🔔🔔"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "🫵🍽️",
+        "🍽️"
+      ],
+      [
+        "🫵😋",
+        "🔔🔔"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 114,
+    "title": "Delikanlım",
+    "artist": "Yıldız Tilbe",
+    "clues": [
+      {
+        "emoji": "🤪🩸👨"
+      },
+      {
+        "emoji": "📍🛑"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "🤪🩸👨"
+      ],
+      [
+        "📍🛑"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 115,
+    "title": "Güllerin İçinden",
+    "artist": "MFÖ",
+    "clues": [
+      {
+        "emoji": "🌹🌹🏃‍♂️🌹🌹"
+      },
+      {
+        "emoji": "🏃‍♂️"
+      },
+      {
+        "emoji": "🙋‍♂️"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "🌹🌹🏃‍♂️🌹🌹"
+      ],
+      [
+        "🏃‍♂️",
+        "🙋‍♂️"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 116,
+    "title": "Cambaz",
+    "artist": "mor ve ötesi",
+    "clues": [
+      {
+        "emoji": "🌍👀"
+      },
+      {
+        "emoji": "🎪🤸‍♂️👀"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "🌍👀"
+      ],
+      [
+        "🎪🤸‍♂️👀"
+      ]
+    ],
+    "category": "rock"
+  },
+  {
+    "id": 117,
+    "title": "Yatcaz Kalkcaz Ordayım",
+    "artist": "Gülşen",
+    "clues": [
+      {
+        "emoji": "🛥️🎷"
+      },
+      {
+        "emoji": "🧍‍♂️🎷"
+      },
+      {
+        "emoji": "🛥️🎷"
+      },
+      {
+        "emoji": "📍"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 3,
+    "rows": [
+      [
+        "🛥️🎷",
+        "🧍‍♂️🎷"
+      ],
+      [
+        "🛥️🎷",
+        "📍"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 118,
+    "title": "Ölürüm Sana",
+    "artist": "Tarkan",
+    "clues": [
+      {
+        "emoji": "💀"
+      },
+      {
+        "emoji": "🫵"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "💀",
+        "🫵"
+      ]
+    ],
+    "category": "pop"
+  },
+  {
+    "id": 119,
+    "title": "Kara Tren",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🖤🚂"
+      },
+      {
+        "emoji": "🐢⏳"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 1,
+    "rows": [
+      [
+        "🖤🚂"
+      ],
+      [
+        "🐢⏳"
+      ]
+    ],
+    "category": "turku"
+  },
+  {
+    "id": 120,
+    "title": "Deniz Üstü Köpürür",
+    "artist": "Anonim türkü",
+    "clues": [
+      {
+        "emoji": "🌊"
+      },
+      {
+        "emoji": "🫧🫧"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "🌊",
+        "🫧🫧"
+      ]
+    ],
+    "category": "turku"
+  },
+  {
+    "id": 121,
+    "title": "Aşk Kaç Beden Giyer",
+    "artist": "Hadise",
+    "clues": [
+      {
+        "emoji": "❤️"
+      },
+      {
+        "emoji": "👕📏"
+      }
+    ],
+    "altAnswers": [],
+    "difficulty": 2,
+    "rows": [
+      [
+        "❤️"
+      ],
+      [
+        "👕📏"
+      ]
+    ],
+    "category": "pop"
+  }
+]
